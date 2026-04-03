@@ -15,6 +15,10 @@ public class Enemy : Chara
     {
         moveDirection = playerTransformRef.position - transform.position;
         moveDirection = moveDirection.normalized;
+
+        transform.up = moveDirection;
+
+
         Move();
 
     }

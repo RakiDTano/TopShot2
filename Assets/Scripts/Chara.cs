@@ -1,11 +1,11 @@
 using UnityEngine;
 
-public class Chara : MonoBehaviour
+public abstract class Chara : MonoBehaviour
 {
     public HealthModule health;
-    [SerializeField] private float moveSpeed;
-    [SerializeField] private Rigidbody2D Rigidbody;
-    [SerializeField] public Vector2 moveDirection;
+    [SerializeField] protected float moveSpeed;
+    [SerializeField] protected Rigidbody2D Rigidbody;
+    [SerializeField] protected Vector2 moveDirection;
 
     public virtual void Start()
     {
@@ -20,11 +20,14 @@ public class Chara : MonoBehaviour
         Rigidbody.AddForce(moveDirection*moveSpeed*Time.fixedDeltaTime);
     }
 
-    
-
-    public void Attack()
+    public void Rotate(Vector3 direction)
     {
-
+        transform.up = direction;
     }
 
+    public virtual void Attack()
+    {
+        
+    }
+                                  
 }
