@@ -116,7 +116,7 @@ Transform:
   m_GameObject: {fileID: 2702131147254815042}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.373, y: 0.479, z: 0}
+  m_LocalPosition: {x: 0.811, y: 0.532, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -182,7 +182,7 @@ Rigidbody2D:
   m_ExcludeLayers:
     serializedVersion: 2
     m_Bits: 0
-  m_Interpolate: 0
+  m_Interpolate: 1
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
@@ -204,10 +204,12 @@ MonoBehaviour:
   playerRef: {fileID: 0}
   playPosition: {x: 0, y: 0}
   ExplosionParticle: {fileID: 2433282508537954060, guid: 3ef3ae421f71c5c4e97fe12dc2fc6312, type: 3}
-  ProjectilePrefb: {fileID: 1686798011259790784, guid: 56f967cbf52db2e4dbba8ddae43f82d5, type: 3}
-  FirePointL: {fileID: 3451381856019039828}
-  FirePointR: {fileID: 4714218813759596439}
-  FireRate: 2
+  projectilePrefab: {fileID: 8721487845600048581, guid: d3dc8ad5dcf4b7849b8aa6d923db5776, type: 3}
+  firePointL: {fileID: 3451381856019039828}
+  firePointR: {fileID: 4714218813759596439}
+  fireRate: 3
+  attackRange: 8
+  stopDistance: 6
 --- !u!60 &1333864794423268002
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -315,7 +317,7 @@ Transform:
   m_GameObject: {fileID: 8456377926891011725}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.368, y: 0.482, z: 0}
+  m_LocalPosition: {x: -0.927, y: 0.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

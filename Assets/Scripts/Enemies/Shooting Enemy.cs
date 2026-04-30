@@ -2,45 +2,62 @@ using UnityEngine;
 
 public class ShootingEnemy : Enemy
 {
-    [SerializeField] private Projectile ProjectilePrefb;
-    [SerializeField] private Transform FirePointL;
-    [SerializeField] private Transform FirePointR;
+    [SerializeField] private ProjectileEnemyV projectilePrefab;
 
-    [SerializeField] private float FireRate;
+    [SerializeField] private Transform firePointL;
+    [SerializeField] private Transform firePointR;
+
+    [SerializeField] private float fireRate = 1f;
+    [SerializeField] private float attackRange = 8f;
+    [SerializeField] private float stopDistance = 6f;
+
     private float nextFireTime;
 
-    public override void Start()
+    public override void Update()
     {
-        base.Start();
+        if (playerRef == null)
+            return;
+
+        float distance = Vector2.Distance(transform.position, playerRef.transform.position);
+
+        Vector2 direction =
+            (playerRef.transform.position - transform.position).normalized;
+
+        transform.up = direction;
+
+       
+        if (distance > stopDistance)
+        {
+            moveDirection = direction;
+            Move();
+        }
+
+        
+        if (distance <= attackRange)
+        {
+            Attack();
+        }
     }
 
     public override void Attack()
     {
-        if (!playerRef || !playerRef.gameObject.activeInHierarchy)
-            return;
-
         if (Time.time < nextFireTime)
             return;
 
-        nextFireTime = Time.time + FireRate;
+        nextFireTime = Time.time + fireRate;
 
-        Shoot(FirePointL);
-        Shoot(FirePointR);
+        Shoot(firePointL);
+        Shoot(firePointR);
     }
+
     private void Shoot(Transform firePoint)
     {
-        Vector2 direction = (playerRef.transform.position - firePoint.position).normalized;
+        Vector2 direction =
+            (playerRef.transform.position - firePoint.position).normalized;
 
-       
-        Quaternion rot = Quaternion.FromToRotation(Vector3.up, direction);
+        Quaternion rot =
+            Quaternion.FromToRotation(Vector3.up, direction);
 
-        Instantiate(ProjectilePrefb, firePoint.position, rot);
+        Instantiate(projectilePrefab, firePoint.position, rot);
     }
-    public override void Update()
-    {
-        base.Update();
-        
-    }
-
-
 }

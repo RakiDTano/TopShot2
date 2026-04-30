@@ -16,7 +16,6 @@ public class Player : Chara , IDash
     public override void Start()
     {
         base.Start();
-        //ChangeWpn(new RangedWpn(projectilePrefab, WpnTip));
         health.OnHealthZero += GameOver;
        
     }

@@ -206,7 +206,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Projectile
   ProjectileSpeed: 5
   ProjectileRb: {fileID: 1340294607151664109}
-  Dmg: 0
+  Dmg: 100
 --- !u!96 &2497140879349111024
 TrailRenderer:
   serializedVersion: 4
