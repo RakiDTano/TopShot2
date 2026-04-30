@@ -15,14 +15,14 @@ public class ExplosiveEnemy : Enemy
     {
         if (Vector2.Distance(transform.position, playerRef.transform.position) > 10)
         {
-            moveSpeed = 200;
+            moveSpeed = 50;
         }
         else
         {
-            moveSpeed = 150;
+            moveSpeed = 25;
         }
 
-        base.Update();
+      base.Update();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)

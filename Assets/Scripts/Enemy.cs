@@ -30,7 +30,7 @@ public class Enemy : Chara
 
         Move();
 
-        if (Vector2.Distance(transform.position, playerRef.transform.position) < 2)
+        if (Vector2.Distance(transform.position, playerRef.transform.position) < 5)
         {
             Attack();
         }
