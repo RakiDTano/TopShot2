@@ -11,12 +11,20 @@ public class Player : Chara , IDash
         moveDirection.x = Input.GetAxisRaw("Horizontal");
         moveDirection.y = Input.GetAxisRaw("Vertical");
 
-        
-        faceDirection = Camera.main.ScreenToWorldPoint(Input.mousePosition) - transform.position;
-        transform.up = faceDirection;
-        faceDirection = faceDirection.normalized;
+        Vector3 mousePos = Camera.main.ScreenToWorldPoint(
+    new Vector3(Input.mousePosition.x, Input.mousePosition.y, -Camera.main.transform.position.z)
+);
 
-        Rotate(faceDirection);
+        faceDirection = (mousePos - transform.position).normalized;
+
+        transform.up = faceDirection;
+
+        //previous aiming mechanic (broken)
+        //faceDirection = Camera.main.ScreenToWorldPoint(Input.mousePosition) - transform.position;
+        //transform.up = faceDirection;
+        //faceDirection = faceDirection.normalized;
+
+        //Rotate(faceDirection);
 
         Move();
 
