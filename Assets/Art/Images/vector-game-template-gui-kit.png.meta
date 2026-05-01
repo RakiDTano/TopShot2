@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 5febaa66d118714498418b9eaefcdca6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8281095300221761041
+    second: vector-game-template-gui-kit_0
+  - first:
+      213: -3019876403739973700
+    second: vector-game-template-gui-kit_1
+  - first:
+      213: -3809350938232842178
+    second: vector-game-template-gui-kit_2
+  - first:
+      213: 7310256917486454729
+    second: vector-game-template-gui-kit_3
+  - first:
+      213: 6512386274243115964
+    second: vector-game-template-gui-kit_4
+  - first:
+      213: 6187883249941015968
+    second: vector-game-template-gui-kit_5
+  - first:
+      213: 666391059512786308
+    second: vector-game-template-gui-kit_6
+  - first:
+      213: 1184666672025531922
+    second: vector-game-template-gui-kit_7
+  - first:
+      213: -5891027400434040291
+    second: vector-game-template-gui-kit_8
+  - first:
+      213: 3332117601286915558
+    second: vector-game-template-gui-kit_9
+  - first:
+      213: 2666033742922132402
+    second: vector-game-template-gui-kit_10
+  - first:
+      213: -8240305395510191726
+    second: vector-game-template-gui-kit_11
+  - first:
+      213: 6016408659612467735
+    second: vector-game-template-gui-kit_12
+  - first:
+      213: -8976940595858813911
+    second: vector-game-template-gui-kit_13
+  - first:
+      213: -7793873872615499374
+    second: vector-game-template-gui-kit_14
+  - first:
+      213: -1347833064183787955
+    second: vector-game-template-gui-kit_15
+  - first:
+      213: 9094246205231482724
+    second: vector-game-template-gui-kit_16
+  - first:
+      213: 6341303355240954075
+    second: vector-game-template-gui-kit_17
+  - first:
+      213: 5814242240334826226
+    second: vector-game-template-gui-kit_18
+  - first:
+      213: -3519019520720059270
+    second: vector-game-template-gui-kit_19
+  - first:
+      213: 2267035209537749418
+    second: vector-game-template-gui-kit_20
+  - first:
+      213: -5312486678601179226
+    second: vector-game-template-gui-kit_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_0
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1594
+        width: 270
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9002713b3a31d80800000000000000
+      internalID: -8281095300221761041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_1
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1594
+        width: 270
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7ae79296e3716d0800000000000000
+      internalID: -3019876403739973700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_2
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1594
+        width: 271
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3894d52187722bc0800000000000000
+      internalID: -3809350938232842178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_3
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1594
+        width: 271
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c74f9f5fef337560800000000000000
+      internalID: 7310256917486454729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_4
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 1594
+        width: 271
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbbf364ffc4a06a50800000000000000
+      internalID: 6512386274243115964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_5
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1253
+        width: 270
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ade250f707cfd550800000000000000
+      internalID: 6187883249941015968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_6
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 1253
+        width: 270
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d71cf432f7f3900800000000000000
+      internalID: 666391059512786308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_7
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 1253
+        width: 271
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2167353cf08c07010800000000000000
+      internalID: 1184666672025531922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_8
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1253
+        width: 271
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1249039acdde3ea0800000000000000
+      internalID: -5891027400434040291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_9
+      rect:
+        serializedVersion: 2
+        x: 1576
+        y: 1253
+        width: 271
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e58886dd4f0e3e20800000000000000
+      internalID: 3332117601286915558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_10
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 888
+        width: 529
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb241e5097aff420800000000000000
+      internalID: 2666033742922132402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_11
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 888
+        width: 287
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29951ebd6ed84ad80800000000000000
+      internalID: -8240305395510191726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_12
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 888
+        width: 433
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71209c3bcc39e7350800000000000000
+      internalID: 6016408659612467735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_13
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 888
+        width: 270
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c4d0607108b6380800000000000000
+      internalID: -8976940595858813911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_14
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 521
+        width: 529
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2991e8ea10996d390800000000000000
+      internalID: -7793873872615499374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_15
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 521
+        width: 287
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e8cc028f88b4de0800000000000000
+      internalID: -1347833064183787955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_16
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 521
+        width: 433
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46744c28db0453e70800000000000000
+      internalID: 9094246205231482724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_17
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 521
+        width: 270
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8312ecdc5d00850800000000000000
+      internalID: 6341303355240954075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_18
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 154
+        width: 529
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa8a3d238650b050800000000000000
+      internalID: 5814242240334826226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_19
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 154
+        width: 287
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74c0d5f36ee92fc0800000000000000
+      internalID: -3519019520720059270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_20
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 154
+        width: 433
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa10dc50380267f10800000000000000
+      internalID: 2267035209537749418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: vector-game-template-gui-kit_21
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 154
+        width: 270
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af5bf733814646b0800000000000000
+      internalID: -5312486678601179226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      vector-game-template-gui-kit_0: -8281095300221761041
+      vector-game-template-gui-kit_1: -3019876403739973700
+      vector-game-template-gui-kit_10: 2666033742922132402
+      vector-game-template-gui-kit_11: -8240305395510191726
+      vector-game-template-gui-kit_12: 6016408659612467735
+      vector-game-template-gui-kit_13: -8976940595858813911
+      vector-game-template-gui-kit_14: -7793873872615499374
+      vector-game-template-gui-kit_15: -1347833064183787955
+      vector-game-template-gui-kit_16: 9094246205231482724
+      vector-game-template-gui-kit_17: 6341303355240954075
+      vector-game-template-gui-kit_18: 5814242240334826226
+      vector-game-template-gui-kit_19: -3519019520720059270
+      vector-game-template-gui-kit_2: -3809350938232842178
+      vector-game-template-gui-kit_20: 2267035209537749418
+      vector-game-template-gui-kit_21: -5312486678601179226
+      vector-game-template-gui-kit_3: 7310256917486454729
+      vector-game-template-gui-kit_4: 6512386274243115964
+      vector-game-template-gui-kit_5: 6187883249941015968
+      vector-game-template-gui-kit_6: 666391059512786308
+      vector-game-template-gui-kit_7: 1184666672025531922
+      vector-game-template-gui-kit_8: -5891027400434040291
+      vector-game-template-gui-kit_9: 3332117601286915558
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

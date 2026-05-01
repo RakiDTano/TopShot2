@@ -9,10 +9,8 @@ public abstract class Chara : MonoBehaviour
 
     public virtual void Start()
     {
-        health = new HealthModule();
-        health.currentHealth = 100;
-
-        Debug.Log(health.currentHealth);
+       health = new HealthModule(100);
+  
     }
 
     public void Move()

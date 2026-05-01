@@ -4,27 +4,33 @@ using UnityEngine.EventSystems;
 public class Player : Chara , IDash
 {
     [SerializeField] private Vector2 faceDirection;
-    private Weapon currentWpnEquiped;
+    [SerializeField]private Weapon currentWpnEquiped;
+    //[SerializeField] private Projectile projectilePrefab; no longer getting the prefab due to changing weapons to scriptable objects
+    [SerializeField] private Transform WpnTip;
+    private float ShootWpnTimr;
+    [SerializeField] GameObject ExplosionParticle;
+    
 
+
+
+    public override void Start()
+    {
+        base.Start();
+        health.OnHealthZero += GameOver;
+       
+    }
     private void Update()
     {
+        ShootWpnTimr += Time.deltaTime;
         moveDirection.x = Input.GetAxisRaw("Horizontal");
         moveDirection.y = Input.GetAxisRaw("Vertical");
 
-        Vector3 mousePos = Camera.main.ScreenToWorldPoint(
-    new Vector3(Input.mousePosition.x, Input.mousePosition.y, -Camera.main.transform.position.z)
-);
-
-        faceDirection = (mousePos - transform.position).normalized;
-
+        
+        faceDirection = Camera.main.ScreenToWorldPoint(Input.mousePosition) - transform.position;
         transform.up = faceDirection;
+        faceDirection = faceDirection.normalized;
 
-        //previous aiming mechanic (broken)
-        //faceDirection = Camera.main.ScreenToWorldPoint(Input.mousePosition) - transform.position;
-        //transform.up = faceDirection;
-        //faceDirection = faceDirection.normalized;
-
-        //Rotate(faceDirection);
+        Rotate(faceDirection);
 
         Move();
 
@@ -33,7 +39,7 @@ public class Player : Chara , IDash
             ExecuteDash();
         }
 
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButton(0))
         {
             Attack();
         }
@@ -43,17 +49,49 @@ public class Player : Chara , IDash
     public void ExecuteDash()
     {
         Debug.Log("Dashing Forward");
-      Rigidbody.AddForce(moveDirection * moveSpeed * 2); 
+      Rigidbody.AddForce(1.5f*moveSpeed * moveDirection); 
     }
 
     public override void Attack()
     {
         base.Attack();
-        currentWpnEquiped.Use();
+        if (currentWpnEquiped is RangedWpn currentRangedWpn)
+        {
+            if (ShootWpnTimr >= currentRangedWpn.fireRate)
+            {
+                currentWpnEquiped.Use(WpnTip);
+                ShootWpnTimr = 0;
+            }
+            else
+            {
+                ShootWpnTimr += Time.deltaTime;
+            }
+        }
+        else
+        {
+            currentWpnEquiped.Use(WpnTip);
+        }
     }
 
     public void ChangeWpn(Weapon newWpn)
     {
         currentWpnEquiped = newWpn;
+    }
+
+    private void GameOver()
+    {
+
+        Instantiate(ExplosionParticle, transform.position, Quaternion.identity);
+
+        if (gameObject.activeInHierarchy)
+        {
+            FindAnyObjectByType<GameManager>().RegisterHiScore();
+            FindAnyObjectByType<GameManager>().ClearAllEnemies();
+
+            gameObject.SetActive(false);
+        }
+
+
+        FindAnyObjectByType<UIManager>().Invoke("GameOverScreenActivate", 2f);
     }
 }
