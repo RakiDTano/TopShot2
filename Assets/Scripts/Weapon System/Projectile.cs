@@ -9,7 +9,7 @@ public class Projectile : MonoBehaviour
     void Start()
     {
         ProjectileRb.linearVelocity = transform.up * ProjectileSpeed;
-        Destroy(gameObject, 5);
+        Destroy(gameObject, 10);
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

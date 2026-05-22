@@ -11,6 +11,11 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TextMeshProUGUI FinalSlay;
 
 
+    // NukePart
+    [SerializeField] private GameObject NUKEREADY;
+    
+
+
     void Start()
     {
         localGameManager = FindAnyObjectByType<GameManager>();
@@ -36,6 +41,10 @@ public class UIManager : MonoBehaviour
         FinalSlay.text = localGameManager.GetCurrentScore().ToString();
     }
 
-
+    public void SetNukeReady(bool isReady)
+    {
+        if (NUKEREADY != null)
+        NUKEREADY.SetActive(isReady);
+    }
 
 }

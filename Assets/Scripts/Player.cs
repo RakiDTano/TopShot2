@@ -51,6 +51,11 @@ public class Player : Chara , IDash
             Attack();
         }
      
+        if (Input.GetMouseButtonDown(1))
+        {
+            NukeIt();
+        }
+
     }
 
     public void ExecuteDash()
@@ -101,4 +106,16 @@ public class Player : Chara , IDash
 
         FindAnyObjectByType<UIManager>().Invoke("GameOverScreenActivate", 2f);
     }
+
+    private void NukeIt()
+    {
+        if (NukeManager.Instance == null) return;
+
+        if (!NukeManager.Instance.TryConsumeNuke()) return;
+
+        // ---- YOUR NUKE EFFECT HERE ----
+        // e.g. destroy all enemies, big explosion, etc.
+    }
+
+
 }
