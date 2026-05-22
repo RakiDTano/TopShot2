@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9cf1923dca8f8cb49b7c6658f94bb2cb, type: 3}
   m_Name: Pistol
   m_EditorClassIdentifier: Assembly-CSharp::RangedWpn
-  damage: 25
+  damage: 50
   FiringSound: {fileID: 8300000, guid: 3061c7b9b32d894478e4126ccce25ca3, type: 3}
   projectilePrefab: {fileID: 1686798011259790784, guid: 56f967cbf52db2e4dbba8ddae43f82d5, type: 3}
   fireRate: 1

@@ -9,6 +9,9 @@ public class Player : Chara , IDash
     [SerializeField] private Transform WpnTip;
     private float ShootWpnTimr;
     [SerializeField] GameObject ExplosionParticle;
+    [SerializeField] AudioSource NukeBoomSource;
+    [SerializeField] AudioClip NukeBoomSound;
+    private GameManager gameManager;
     
 
 
@@ -17,7 +20,7 @@ public class Player : Chara , IDash
     {
         base.Start();
         health.OnHealthZero += GameOver;
-       
+        gameManager = FindAnyObjectByType<GameManager>();
     }
     private void Update()
     {
@@ -113,8 +116,8 @@ public class Player : Chara , IDash
 
         if (!NukeManager.Instance.TryConsumeNuke()) return;
 
-        // ---- YOUR NUKE EFFECT HERE ----
-        // e.g. destroy all enemies, big explosion, etc.
+        NukeBoomSource.PlayOneShot(NukeBoomSound);
+        gameManager.NUKE();
     }
 
 

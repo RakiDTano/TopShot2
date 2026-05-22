@@ -20,13 +20,15 @@ public class GameManager : MonoBehaviour
 
     private int currentScore;
 
+    [SerializeField] private GameObject NukeUI;
+
 
 
     private void SpawnRdmPickUp(Vector2 position)
     {
-        int rdmIndex = Random.Range(0,PickUpPrefb.Length);
+        int rdmIndex = Random.Range(0, PickUpPrefb.Length);
         PickUp rdmPickUp = PickUpPrefb[rdmIndex];
-        Instantiate(rdmPickUp,position,Quaternion.identity);
+        Instantiate(rdmPickUp, position, Quaternion.identity);
     }
 
     private void Start()
@@ -38,7 +40,7 @@ public class GameManager : MonoBehaviour
     private IEnumerator SpawnEnemy()
     {
         while (true)
-         {
+        {
             yield return new WaitForSeconds(3);
 
 
@@ -57,13 +59,13 @@ public class GameManager : MonoBehaviour
             newClonedEnemy.transform.position = randomTransform.position;
         }
 
-        
+
 
     }
 
     public void RemoveEnemyFromList(Enemy toRemove)
     {
-        
+
         allEnemies.Remove(toRemove);
         currentScore += 10;
 
@@ -83,7 +85,7 @@ public class GameManager : MonoBehaviour
         if (currentScore > PlayerPrefs.GetInt("HiScore"))
         {
             PlayerPrefs.SetInt("HiScore", currentScore);
-            
+
         }
     }
 
@@ -95,36 +97,47 @@ public class GameManager : MonoBehaviour
             {
                 Destroy(enemy.gameObject);
             }
-            
+
         }
 
         StopAllCoroutines();
         allEnemies.Clear();
 
+        //UI needs to be turned OFF to ensure the visual and sounds are not seen and heard in gameover screen
+        NukeUI.SetActive(false);
+
+    }
+
+    public void NUKE()
+    {
+        foreach (Enemy enemy in allEnemies)
+        {
+            if (enemy != null)
+            {
+                Destroy(enemy.gameObject);
+            }
+        }
     }
 
 
 
+        /*
+    playerChara = FindAnyObjectByType<Player>();
 
-  
+    sword = new MeleeWpn();
+    rifle = new RangedWpn();
 
-    /*
-playerChara = FindAnyObjectByType<Player>();
+    playerChara.ChangeWpn(sword);
+    */
 
-sword = new MeleeWpn();
-rifle = new RangedWpn();
-
-playerChara.ChangeWpn(sword);
-*/
-
-    /*
-      if (Input.GetKeyDown(KeyCode.Alpha1))
-      {
-          playerChara.ChangeWpn(sword);
-      }
-      else if (Input.GetKeyDown(KeyCode.Alpha2))
-      {
-          playerChara.ChangeWpn(rifle);
-      }
-     */
-}
+        /*
+          if (Input.GetKeyDown(KeyCode.Alpha1))
+          {
+              playerChara.ChangeWpn(sword);
+          }
+          else if (Input.GetKeyDown(KeyCode.Alpha2))
+          {
+              playerChara.ChangeWpn(rifle);
+          }
+         */
+    }
