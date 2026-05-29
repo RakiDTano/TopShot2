@@ -22,6 +22,9 @@ public class GameManager : MonoBehaviour
 
     [SerializeField] private GameObject NukeUI;
 
+    [SerializeField] private AudioSource Music;
+    [SerializeField] private AudioSource GameOverSound;
+
 
 
     private void SpawnRdmPickUp(Vector2 position)
@@ -106,6 +109,9 @@ public class GameManager : MonoBehaviour
         //UI needs to be turned OFF to ensure the visual and sounds are not seen and heard in gameover screen
         NukeUI.SetActive(false);
 
+        //Music needs to stop and play game over sound
+        AudioChange();
+
     }
 
     public void NUKE()
@@ -119,25 +125,29 @@ public class GameManager : MonoBehaviour
         }
     }
 
-
-
-        /*
-    playerChara = FindAnyObjectByType<Player>();
-
-    sword = new MeleeWpn();
-    rifle = new RangedWpn();
-
-    playerChara.ChangeWpn(sword);
-    */
-
-        /*
-          if (Input.GetKeyDown(KeyCode.Alpha1))
-          {
-              playerChara.ChangeWpn(sword);
-          }
-          else if (Input.GetKeyDown(KeyCode.Alpha2))
-          {
-              playerChara.ChangeWpn(rifle);
-          }
-         */
+    public void AudioChange()
+    {
+        Music.gameObject.SetActive(false);
+        GameOverSound.gameObject.SetActive(true);
     }
+
+    /*
+playerChara = FindAnyObjectByType<Player>();
+
+sword = new MeleeWpn();
+rifle = new RangedWpn();
+
+playerChara.ChangeWpn(sword);
+*/
+
+    /*
+      if (Input.GetKeyDown(KeyCode.Alpha1))
+      {
+          playerChara.ChangeWpn(sword);
+      }
+      else if (Input.GetKeyDown(KeyCode.Alpha2))
+      {
+          playerChara.ChangeWpn(rifle);
+      }
+     */
+}
